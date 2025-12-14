@@ -1,0 +1,86 @@
+{
+  "validation_perplexity": 3.6078066084441915,
+  "validation_loss": 1.2831,
+  "total_samples": 10,
+  "total_tokens": 5120,
+  "token_level_validity": 99.78515625,
+  "sample_level_validity": 20.0,
+  "structural_errors": 11,
+  "midi_success_percentage": 100.0,
+  "samples": {
+    "unconditional": [
+      {
+        "name": "unconditional_sample_1",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 2
+      },
+      {
+        "name": "unconditional_sample_2",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 2
+      },
+      {
+        "name": "unconditional_sample_3",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 1
+      },
+      {
+        "name": "unconditional_sample_4",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 1
+      },
+      {
+        "name": "unconditional_sample_5",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 2
+      }
+    ],
+    "conditional": [
+      {
+        "name": "conditional_sample_1",
+        "num_tokens": 512,
+        "syntax_valid": true,
+        "midi_success": true,
+        "num_errors": 0
+      },
+      {
+        "name": "conditional_sample_2",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 1
+      },
+      {
+        "name": "conditional_sample_3",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 1
+      },
+      {
+        "name": "conditional_sample_4",
+        "num_tokens": 512,
+        "syntax_valid": true,
+        "midi_success": true,
+        "num_errors": 0
+      },
+      {
+        "name": "conditional_sample_5",
+        "num_tokens": 512,
+        "syntax_valid": false,
+        "midi_success": true,
+        "num_errors": 1
+      }
+    ]
+  }
+}
